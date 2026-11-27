@@ -1,4 +1,4 @@
-# 💻 Monish B V — Computer Science Undergrad
+# 💻 Monish B V — Computer Science Undergrade
 
 ![Java](https://img.shields.io/badge/JAVA-FULL--STACK-000000?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/SPRING_BOOT-BACKEND-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
